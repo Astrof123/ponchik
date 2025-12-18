@@ -116,8 +116,7 @@ class StorageService:
             storage=from_storage,
             quantity=transfer_dto.quantity,
             unit_measurement=unit_measurement,
-            transaction_type="out",
-            comment=transfer_dto.comment or f"Перенос на склад '{to_storage.name}'"
+            transaction_type="out"
         )
         
         # Создаем транзакцию поступления на целевой склад
@@ -127,8 +126,7 @@ class StorageService:
             storage=to_storage,
             quantity=transfer_dto.quantity,
             unit_measurement=unit_measurement,
-            transaction_type="in",
-            comment=transfer_dto.comment or f"Перенос со склада '{from_storage.name}'"
+            transaction_type="in"
         )
         
         # Сохраняем транзакции
