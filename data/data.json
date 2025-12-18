@@ -1,0 +1,560 @@
+{
+  "export_date": "2025-11-28T21:16:13.708486",
+  "units_measure": [
+    {
+      "base_unit": null,
+      "coefficient": 1,
+      "id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746",
+      "name": "грамм"
+    },
+    {
+      "base_unit_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746",
+      "coefficient": 1000,
+      "id": "ef9a8851-2f4d-48e3-a3a7-e8ac70402fbb",
+      "name": "кг"
+    }
+  ],
+  "groups_nomenclature": [
+    {
+      "id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "name": "Ингредиенты"
+    }
+  ],
+  "nomenclatures": [
+    {
+      "full_name": "Новое название для муки",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "name": "wheat flour",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "oatmeal",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "name": "oatmeal",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "granulated sugar",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "name": "sugar",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "butter",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "name": "butter",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "chicken egg",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "name": "chicken egg",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "dark chocolate",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "625a6599-a7e0-4155-9540-9f4943fbfeb9",
+      "name": "dark chocolate",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "baking powder",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "name": "baking powder",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "full_name": "salt",
+      "group_nomenclature_id": "9cdff189-920d-4ccf-bb7d-1b79a8c4c069",
+      "id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "name": "salt",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    }
+  ],
+  "storages": [
+    {
+      "id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "name": "Основной склад"
+    },
+    {
+      "id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "name": "Резервный склад"
+    }
+  ],
+  "recipes": [
+    {
+      "description": "Время приготовления: 25 минут\n            Духовку разогрейте до 180°C. Противень застелите бумагой для выпечки.\n            Шоколад измельчите на небольшие кусочки ножом.\n            Масло комнатной температуры взбейте с сахаром до легкой пены.\n            Добавьте яйцо и взбивайте еще 1-2 минуты до однородности.\n            В отдельной миске смешайте овсяные хлопья, муку, разрыхлитель и соль.\n            Соедините сухие ингредиенты с масляной смесью, добавьте измельченный шоколад.\n            Замесите тесто ложкой до однородной консистенции.\n            Сформируйте небольшие шарики (примерно по 30-40 гр), выложите на противень и слегка приплюсните.\n            Выпекайте 12-15 минут до золотистого края. Дайте печенью остыть на противне 5 минут перед подачей.\n            Приятного аппетита!",
+      "id": "6eee0d58-7c74-4d09-aab9-22484c0fb4de",
+      "ingredients": {
+        "wheat flour": 100,
+        "oatmeal": 200,
+        "sugar": 150,
+        "butter": 180,
+        "chicken egg": 55,
+        "dark chocolate": 100,
+        "baking powder": 5,
+        "salt": 2
+      },
+      "name": "cookies"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2025-11-16T21:13:28.023184",
+      "id": "77ea2186-3c90-4a85-9771-0631c8702840",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 154.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-12T21:13:28.023184",
+      "id": "1e4110c0-78e5-4629-85ca-c417178a7aae",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 546.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-25T21:13:28.023184",
+      "id": "a3e37c78-70ba-4d46-a6aa-fd41e1ace5eb",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 138.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-15T21:13:28.023184",
+      "id": "0448da80-b8ee-43cb-82c3-5506fa0fe480",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 635.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-07T21:13:28.023184",
+      "id": "25788fb1-8c27-429b-b703-16a43895a93e",
+      "nomenclature_id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "quantity": 725.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-13T21:13:28.023184",
+      "id": "6119e1c4-e5bd-4e89-a381-b0bbf57deffd",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 434.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-04T21:13:28.023184",
+      "id": "f2f613e5-6308-470a-8b89-01ae8fbf5ec3",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 507.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-02T21:13:28.023184",
+      "id": "041cc90d-dcda-45a0-9251-a5500a66f80f",
+      "nomenclature_id": "625a6599-a7e0-4155-9540-9f4943fbfeb9",
+      "quantity": 272.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-17T21:13:28.023184",
+      "id": "e1660eb7-da28-42d9-8701-ab461e570691",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 374.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-22T21:13:28.023184",
+      "id": "a1af7370-5847-419a-9d8f-259a8ae4146e",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 966.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-05T21:13:28.023184",
+      "id": "4bdaa6d6-5036-44bc-a0b2-e1f3ef7265a7",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 999.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-21T21:13:28.023184",
+      "id": "8aee5681-6d56-4e73-bb48-b026f12c8900",
+      "nomenclature_id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "quantity": 488.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-28T21:13:28.023184",
+      "id": "0994b748-eba4-4162-8ad2-f8612e10b7e4",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 422.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-05T21:13:28.023184",
+      "id": "80173614-3f3d-4477-b7d7-13bf42572c0f",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 161.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-23T21:13:28.023184",
+      "id": "a4a9e7d6-c515-4cbd-acd3-90397d2a5357",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 981.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-20T21:13:28.023184",
+      "id": "193b6d94-3be9-4406-90e2-346ac082046b",
+      "nomenclature_id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "quantity": 480.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-10-29T21:13:28.023184",
+      "id": "3f0d22e5-947c-4aaa-9b92-cae77818aaf3",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 658.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-04T21:13:28.023184",
+      "id": "f44ed48f-482e-463d-a40b-6e4f070d97f9",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 586.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-05T21:13:28.023184",
+      "id": "0d2e7b10-be87-44e4-90c1-456dbff2b612",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 682.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-25T21:13:28.023184",
+      "id": "313d0587-dc9b-419b-857f-657d0ff5995f",
+      "nomenclature_id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "quantity": 804.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-10-31T21:13:28.023184",
+      "id": "b37cb51c-db05-49bf-8329-0fee76e75cf7",
+      "nomenclature_id": "625a6599-a7e0-4155-9540-9f4943fbfeb9",
+      "quantity": 268.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-14T21:13:28.023184",
+      "id": "4ade1023-dbfd-4cac-842c-aeff2031befa",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 301.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-25T21:13:28.023184",
+      "id": "9e57a46d-ea47-4c8f-bd47-63e1ce003653",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 674.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-15T21:13:28.023184",
+      "id": "4826c2ef-df61-4bb4-b39d-8ff7a6ebf155",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 693.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-18T21:13:28.023184",
+      "id": "a4cfb547-a681-4893-af67-070a7968efab",
+      "nomenclature_id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "quantity": 605.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-20T21:13:28.023184",
+      "id": "8b3c571c-085d-47f0-b723-5e35cd21ad26",
+      "nomenclature_id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "quantity": 249.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-03T21:13:28.023184",
+      "id": "d8ace631-47ca-4237-a7b4-32e82ba602e9",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 228.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-22T21:13:28.023184",
+      "id": "ca3e1fcd-a12d-48e5-bfd3-cb0974a861c6",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 350.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-01T21:13:28.023184",
+      "id": "ff678e63-cfdf-4f74-a2c1-563e67b8365e",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 659.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-13T21:13:28.023184",
+      "id": "508733ab-52dd-400b-b19f-fb821af04869",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 899.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-05T21:13:28.023184",
+      "id": "63c88859-4a18-4ebe-ad73-6185c3bb2473",
+      "nomenclature_id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "quantity": 978.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-23T21:13:28.023184",
+      "id": "0c8866b4-b2b6-460a-b685-ee0479ee72ae",
+      "nomenclature_id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "quantity": 291.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-24T21:13:28.023184",
+      "id": "68250aa9-ee05-46a3-a759-31acab31ca18",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 756.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-27T21:13:28.023184",
+      "id": "2ab90032-9b67-41f7-99c2-e4235830c7a5",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 437.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-18T21:13:28.023184",
+      "id": "3369db11-ba67-48ba-bc33-63543fe395c5",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 301.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-03T21:13:28.023184",
+      "id": "4483592f-223a-484d-ad0f-75837705a83f",
+      "nomenclature_id": "504ebdc2-10fe-4928-bb4c-a0f35e06e845",
+      "quantity": 982.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-10-29T21:13:28.023184",
+      "id": "9ed649d5-a998-43df-8a72-1985e8e7e6cf",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 534.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-19T21:13:28.023184",
+      "id": "da1cc404-cf1f-4b84-a6d4-d71be0c6f668",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 861.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-11T21:13:28.023184",
+      "id": "d8a15415-c4ed-467f-afe0-ab558cc7e0c5",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 168.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-06T21:13:28.023184",
+      "id": "53f0c5dc-24ae-403d-99b8-cb877f96b718",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 748.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-17T21:13:28.023184",
+      "id": "4637aeb2-8785-43bc-94c2-9cb43e67dfbb",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 874.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-05T21:13:28.023184",
+      "id": "0e84099b-06b7-4c4e-a95c-ce62a196a6ad",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 570.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-15T21:13:28.023184",
+      "id": "e11840d9-f0d4-4217-93fe-139072c51b6f",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 612.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-07T21:13:28.023184",
+      "id": "a6fa6fac-c4d1-45d9-9983-e26c20961397",
+      "nomenclature_id": "43d4d5dd-12b3-4824-9934-c01647b29317",
+      "quantity": 397.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-16T21:13:28.023184",
+      "id": "d43608fd-b2a5-4428-bd14-9b9ef56e866d",
+      "nomenclature_id": "5583a8d5-0c08-4d5c-b2b6-1835892f6f8b",
+      "quantity": 697.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-14T21:13:28.023184",
+      "id": "128b933d-5c4c-4046-ae90-c7d54e6a1705",
+      "nomenclature_id": "36efa942-c9b7-43a0-9b09-f180a62eef17",
+      "quantity": 709.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-16T21:13:28.023184",
+      "id": "245eba30-58be-438a-857a-a953cf262eff",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 497.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-23T21:13:28.023184",
+      "id": "5ae48a32-9d33-4ff4-a69d-46ccca1326d0",
+      "nomenclature_id": "29ece285-00e8-431b-b90c-bb7d4ac9a150",
+      "quantity": 646.0,
+      "storage_id": "e5007a0f-cee6-4f50-815b-c85472190730",
+      "transaction_type": "in",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-18T21:13:28.023184",
+      "id": "37e20735-d6ff-45f3-a150-2d3a02ab52a9",
+      "nomenclature_id": "a7380aba-2406-4793-b768-40653a9e8abb",
+      "quantity": 119.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    },
+    {
+      "date": "2025-11-19T21:13:28.023184",
+      "id": "941840ee-b1ff-49f2-b7b5-e3ba90c9440e",
+      "nomenclature_id": "0f9d55f0-c5b3-47d3-9973-c78014e633b5",
+      "quantity": 111.0,
+      "storage_id": "b6e3dab9-5abe-4328-8fe7-df5d1c7341c8",
+      "transaction_type": "out",
+      "unit_measurement_id": "e71a2f4c-a36d-41e3-a2e5-82b14e8e1746"
+    }
+  ]
+}

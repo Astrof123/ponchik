@@ -1,0 +1,13 @@
+{
+    "company": {
+        "name": "Ромашка",
+        "account": 40702810000,
+        "correspondent_account": 30101810000,
+        "BIK": 44525225,
+        "ownership_type": "ООО",
+        "INN": 123456789012
+    },
+    "response_format": "CSV",
+    "first_start": false,
+    "blocking_date": "2024-01-01T00:00:00"
+}
